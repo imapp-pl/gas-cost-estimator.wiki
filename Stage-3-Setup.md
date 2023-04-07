@@ -7,7 +7,7 @@ Source: https://github.com/NethermindEth/nethermind
 
 Lead: Jacek Glen
 
-Benchmark implementation: https://github.com/imapp-pl/nethermind/tree/precompile_benchmarks (based on https://github.com/imapp-pl/nethermind/tree/imapp_benchmark)
+Benchmark implementation: https://github.com/imapp-pl/nethermind/tree/evm_gas_cost_stage_3 
 ```
 cd src/Nethermind/Nethermind.Benchmark.Runner
 dotnet run -c Release -- -m precompilesBytecode
