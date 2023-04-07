@@ -10,7 +10,7 @@ Lead: Jacek Glen
 Benchmark implementation: https://github.com/imapp-pl/nethermind/tree/evm_gas_cost_stage_3 
 ```
 cd src/Nethermind/Nethermind.Benchmark.Runner
-dotnet run -c Release -- -m precompilesBytecode
+dotnet run -c Release -- -m bytecode
 ```
 
 # Erigon
