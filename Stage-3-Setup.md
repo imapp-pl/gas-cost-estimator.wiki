@@ -7,7 +7,7 @@ Source: https://github.com/NethermindEth/nethermind
 
 Lead: Jacek Glen
 
-Benchmark implementation: https://github.com/imapp-pl/nethermind/tree/evm_gas_cost_stage_3 (based on Shapella-ready https://github.com/NethermindEth/nethermind/releases/tag/1.17.3)
+Benchmark implementation: https://github.com/imapp-pl/nethermind/tree/evm_gas_cost_stage_3 (based on Shapella-ready release https://github.com/NethermindEth/nethermind/releases/tag/1.17.3)
 ```
 cd src/Nethermind/Nethermind.Benchmark.Runner
 dotnet run -c Release -- -m bytecode
@@ -20,7 +20,7 @@ Source: https://github.com/NethermindEth/nethermind
 
 Lead: 
 
-Benchmark implementation: https://github.com/imapp-pl/erigon/tree/evm_gas_cost_stage_3 (based on Shapella-ready https://github.com/ledgerwatch/erigon/releases/tag/v2.42.0)
+Benchmark implementation: https://github.com/imapp-pl/erigon/tree/evm_gas_cost_stage_3 (based on Shapella-ready release https://github.com/ledgerwatch/erigon/releases/tag/v2.42.0)
 ```
 cd core/vm/runtime
 go test -bench=BenchmarkBytecode -count=10 > bench.txt
