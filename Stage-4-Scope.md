@@ -1,5 +1,4 @@
-## Scope
-EVMs:
+## EVMs
 - EvmOne
 - Geth
 - Nethermind
