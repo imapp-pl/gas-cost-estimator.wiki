@@ -33,6 +33,8 @@ The goal is to enable anyone to run the measurements and reproduce the report on
     - OPCODE selection
     - Precompile selection
     - EVM selection
+    - download program bytecodes for measurement
+    - generate own program bytecodes 
 
 ## Tooling
 
