@@ -45,7 +45,7 @@ The goal is to enable anyone to run the measurements and reproduce the report on
     - use measurements to generate a report
     - options for scaling the results to the common denominator, choose scaling factors
     - options for scaling the alternative gas cost schedule (i.e. fitting the existing schedule to minimize changes)
-    - weighting EFMs: performance, popularity, custom
+    - weighting EVMs: performance, popularity, custom
     - estimate the effects of the alternative gas cost (e.g. cost change in ERC20 transfer or swap)
 
 ## OPCODEs
