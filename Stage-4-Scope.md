@@ -90,3 +90,6 @@ New OPCODEs are to be added to the Gas Cost Estimator
 ## Precompiles
 - All precompiles?
 - execution through EVM, not direct measurement
+
+## Optional
+- report validator
