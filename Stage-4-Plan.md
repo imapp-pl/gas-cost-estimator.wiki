@@ -16,13 +16,13 @@ The goal is to enable anyone to run the measurements and reproduce the report on
     - separate image for the report creation
     - document drawbacks of using virtual env
     - good starting point
-- Script using pre-compiled binaries 
+- Basic: Script using pre-compiled binaries 
     - Linux only?
     - Add Mac/Windows support?
     - avoid installing any software on the local machine
     - assess if machine-specific optimizations can affect the measurements
     - store multiple versions/releases
-- Script for custom compilations
+- Advanced: Script for custom compilations
     - check if tools/frameworks exist before installing anything
     - warn of the very intrusive nature of this 
     - clone and compile EVMs
