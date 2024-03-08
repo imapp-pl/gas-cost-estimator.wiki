@@ -55,11 +55,16 @@ New OPCODEs are to be added to the Gas Cost Estimator
     - STORE
     - TLOAD
     - TSTORE
+    - warm/cold storage
+    - mock persistent storage?
+    - cost of accessing historical accounts?
 - Calls
     - CALL
     - CALLCODE
     - DELEGATECALL
     - STATICCALL
+    - the impact of cold and warm contract, memory_expansion_cost + code_execution_cost + address_access_cost
+    - deprecated opcodes? 
 - Ext
     - EXTCODESIZE
     - EXTCODECOPY
@@ -67,6 +72,8 @@ New OPCODEs are to be added to the Gas Cost Estimator
 - Create
     - CREATE
     - CREATE2
+    - how to re-use EVM instance for CREATE2 (the same contract address to be created)
+    - the impact of created contract complexity
 - Other
     - SHA3
     - BALANCE
