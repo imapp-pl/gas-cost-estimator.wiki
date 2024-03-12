@@ -41,7 +41,7 @@ The goal is to enable anyone to run the measurements and reproduce the report on
     - pay-per-run?
     - limit usage?
     - automatically generate report
-    - UI
+- UI
 - Gas Cost Schedule Generator
     - use measurements to generate a report
     - options for scaling the results to the common denominator, choose scaling factors
