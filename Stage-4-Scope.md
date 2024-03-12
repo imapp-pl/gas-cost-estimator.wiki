@@ -61,7 +61,7 @@ New OPCODEs are to be added to the Gas Cost Estimator
     - cost of accessing historical accounts?
 - Calls
     - CALL
-    - CALLCODE
+    - CALLCODE (deprecated)
     - DELEGATECALL
     - STATICCALL
     - the impact of cold and warm contract, memory_expansion_cost + code_execution_cost + address_access_cost
