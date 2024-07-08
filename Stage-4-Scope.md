@@ -78,6 +78,7 @@ New OPCODEs are to be added to the Gas Cost Estimator
     - how to re-use EVM instance for CREATE2 (the same contract address to be created)
     - the impact of created contract complexity
 - Other
+    - MCOPY
     - SHA3
     - BALANCE
     - BLOCKHASH
