@@ -1,6 +1,6 @@
 ## Pre Devcon
 
-- EvmOne: Enable benchmarks, similar to other clients.
+- *EvmOne*: Enable benchmarks, similar to other clients.
 - Geth: Investigate division in result. Compare to Erigon, which was done in a similar way.
 - Nethermind: Investigate missing opcodes: MCOPY
 - EthereumJs: Investigate missing opcodes: CREATE2
