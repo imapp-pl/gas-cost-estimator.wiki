@@ -9,7 +9,7 @@
 - **STOP opcode**: Use binary measurement, with and without STOP, if results are not conclusive, describe problems and ignore (PG)
 - **RETURN/REVERT opcodes**: Investigate benchmark results, and make sure they make sense (PG)
 - **TLOAD/TSTORE opcodes**: Create bytecodes for benchmarking these opcodes (ŁG)
-- **Measure Arguments**: For all new opcodes create program bytecodes to measure arguments in a similar way to the previous stages. If short on time, skip opcodes with constant cost.
+- **Measure Arguments**: For all new opcodes create program bytecodes to measure arguments in a similar way to the previous stages. If short on time, skip opcodes with constant cost. (PG)
 - **Precompiles**: Generate program bytecodes to measure precompiles
 - **Report (marginal)**: Regenerate marginal report with all opcodes and clients (ŁG)
 - **Report (arguments)**: Create arguments report for opcodes where it makes sense
