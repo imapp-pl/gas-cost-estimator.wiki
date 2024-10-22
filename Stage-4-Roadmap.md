@@ -10,7 +10,7 @@
 - **RETURN/REVERT opcodes**: Investigate benchmark results, and make sure they make sense (PG)
 - **TLOAD/TSTORE opcodes**: Create bytecodes for benchmarking these opcodes (ŁG)
 - **Measure Arguments**: For all new opcodes create program bytecodes to measure arguments in a similar way to the previous stages. If short on time, skip opcodes with constant cost. (PG)
-- **Precompiles**: Generate program bytecodes to measure precompiles
+- **Precompiles**: Generate program bytecodes to measure precompiles (Jacek)
 - **Report (marginal)**: Regenerate marginal report with all opcodes and clients (ŁG)
 - **Report (arguments)**: Create arguments report for opcodes where it makes sense
 - **Report (precompiles)**: Create a precompiles report. We might compare the results to some basic opcodes to verify the cost. Also can compare to `SHA3` opcode result.
