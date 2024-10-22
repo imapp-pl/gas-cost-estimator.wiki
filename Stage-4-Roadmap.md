@@ -16,6 +16,7 @@
 - **Report (precompiles)**: Create a precompiles report. We might compare the results to some basic opcodes to verify the cost. Also can compare to `SHA3` opcode result.
 - **Report (final)**: Write a final report, similar to stage III.
 - **Gas Cost Schedule**: Create a proposal for Gas Cost Schedule changes
+- **BALANCE Opcode**: Measure warm addresses only
 
 ## Post Devcon
 - **Dockerize Report Generator**: That should take as an input benchmark results and output report html file.
