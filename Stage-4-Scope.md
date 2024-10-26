@@ -106,6 +106,6 @@ New OPCODEs are to be added to the Gas Cost Estimator
 ### EIP-2537: Precompile for BLS12-381 curve operations
 It has been suggested that the forthcoming EIP is added to Stage 4
 - [EIP](https://eips.ethereum.org/EIPS/eip-2537#g1g2-msm)
-- [Test data](https://eips.ethereum.org/assets/eip-2537/test-vectors)
+- [Test data 1](https://eips.ethereum.org/assets/eip-2537/test-vectors), [Test data 2](https://raw.githubusercontent.com/ethereum/go-ethereum/refs/heads/master/core/vm/testdata/precompiles/blsG1MultiExp.json)
 - [Request for gas cost change](https://ethereum-magicians.org/t/eip-2537-bls12-precompile-discussion-thread/4187/76)
 
