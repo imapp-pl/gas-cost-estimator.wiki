@@ -4,7 +4,7 @@
 - **Geth**: Investigate division in the result. Compare to Erigon, which was done in a similar way. (Jacek)
 - **Nethermind**: Investigate missing opcodes: MCOPY (check benchmark results for any other missing) (Jacek)
 - **EthereumJs**: Investigate missing opcodes: CREATE, CREATE2 (check benchmark results for any other missing) (PG)
-- **Besu**: Enable benchmarks, similar to other clients. Enhance `evmtool`. (ŁG)
+- ~~**Besu**: Enable benchmarks, similar to other clients. Enhance `evmtool`. (ŁG)~~
 - ~~**Release**: Create a 0.1 release with binaries compiled for all clients and platforms: Linux x64, Linux Arm64, MacOS x64, MacOS Arm64, and Windows x64. For EthereumJs, use the bundled JS file. (Jacek)~~
 - **STOP opcode**: Use binary measurement, with and without STOP, if results are not conclusive, describe problems and ignore (PG)
 - **RETURN/REVERT opcodes**: Investigate benchmark results, and make sure they make sense (PG)
