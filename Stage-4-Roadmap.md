@@ -13,7 +13,7 @@
 - **Precompiles**: Generate program bytecodes to measure precompiles (Jacek)
 - **Report (marginal)**: Regenerate marginal report with all opcodes and clients (ŁG)
 - **Report (arguments)**: Create arguments report for opcodes where it makes sense
-- **Report (precompiles)**: Create a precompiles report. We might compare the results to some basic opcodes to verify the cost. Also can compare to `SHA3` opcode result.
+- **Report (precompiles)**: Create a precompiles report. We might compare the results to some basic opcodes to verify the cost. Also can compare to `SHA3` opcode result. (ŁG)
 - **Report (final)**: Write a final report, similar to stage III.
 - **Gas Cost Schedule**: Create a proposal for Gas Cost Schedule changes
 - **BALANCE Opcode**: Measure warm addresses only
