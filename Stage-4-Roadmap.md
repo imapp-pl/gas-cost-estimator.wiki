@@ -1,7 +1,7 @@
 ## Pre Devcon
 
 - ~~**EvmOne**: Enable benchmarks, similar to other clients. (Jacek)~~
-- **Geth**: Investigate division in the result. Compare to Erigon, which was done in a similar way. (Jacek)
+- ~~**Geth**: Investigate division in the result. Compare to Erigon, which was done in a similar way. (Jacek)~~
 - **Nethermind**: Investigate missing opcodes: MCOPY (check benchmark results for any other missing) (Jacek)
 - **EthereumJs**: Investigate missing opcodes: CREATE, CREATE2 (check benchmark results for any other missing) (PG)
 - ~~**Besu**: Enable benchmarks, similar to other clients. Enhance `evmtool`. (ŁG)~~
