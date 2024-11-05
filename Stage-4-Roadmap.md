@@ -1,7 +1,7 @@
 ## Pre Devcon
 
 - ~~**EvmOne**: Enable benchmarks, similar to other clients. (Jacek)~~
-- ~~**Geth**: Investigate division in the result. Compare to Erigon, which was done in a similar way. (Jacek)~~
+- **Geth**: Investigate division in the result. Compare to Erigon, which was done in a similar way.
 - ~~**Nethermind**: Investigate missing opcodes: MCOPY (check benchmark results for any other missing) (Jacek)~~
 - **EthereumJs**: Investigate missing opcodes: CREATE, CREATE2 (check benchmark results for any other missing) (PG)
 - ~~**Besu**: Enable benchmarks, similar to other clients. Enhance `evmtool`. (ŁG)~~
@@ -16,7 +16,8 @@
 - **Report (precompiles)**: Create a precompiles report. We might compare the results to some basic opcodes to verify the cost. Also can compare to `SHA3` opcode result. (ŁG)
 - **Report (final)**: Write a final report, similar to stage III.
 - **Gas Cost Schedule**: Create a proposal for Gas Cost Schedule changes
-- **BALANCE Opcode**: Measure warm addresses only
+- **BALANCE Opcode**: Add program bytecode, measure warm addresses only
+- **CALLDATACOPY Opcode**: Add calldata to benchmark or create a contract with the opcode
 
 ## Post Devcon
 - **Dockerize Report Generator**: That should take as an input benchmark results and output report html file.
