@@ -16,7 +16,7 @@
 - **Report (precompiles)**: Create a precompiles report. We might compare the results to some basic opcodes to verify the cost. Also can compare to `SHA3` opcode result. (ŁG)
 - **Report (final)**: Write a final report, similar to stage III.
 - **Gas Cost Schedule**: Create a proposal for Gas Cost Schedule changes
-- **BALANCE Opcode**: Add program bytecode, measure warm addresses only
+- **BALANCE Opcode**: Add program bytecode, measure warm addresses only (PG)
 - **CALLDATACOPY Opcode**: Add calldata to benchmark or create a contract with the opcode
 
 ## Post Devcon
